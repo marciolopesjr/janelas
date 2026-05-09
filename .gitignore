@@ -1,0 +1,5 @@
+/target
+janelas.toml
+target/
+Cargo.lock
+i3/
